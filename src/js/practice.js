@@ -12,7 +12,7 @@ const favoriteColor = 'orange';
 console.log(`Мій улюблений колір — ${favoriteColor}`);
 
 
-
+// fef
 // 3.
 // Створи змінні num1 і num2.
 // Знайди їх суму та запиши в змінну total.
