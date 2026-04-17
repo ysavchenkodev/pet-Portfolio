@@ -1,0 +1,108 @@
+//*===================================================
+@use './variables' as *;
+@use './mixins' as *;
+//*===================================================
+.main-header {
+    
+    @include mobile-only {
+        .container {
+            position: relative;
+        }
+        padding-block: 30px;
+            &__menu {
+                display: none;
+            };
+           
+        }
+
+    @include mobile-up {
+        .container {
+            @include el-center;
+            justify-content: space-between;
+        }
+    
+        &__btn {
+            @include el-btn-accent;
+            padding: 8px 16px;
+        }
+
+        &__logo {
+            @include mobile-only {
+                position: absolute;
+                left: 50%;
+                transform: translateX(-50%);
+            }
+            @include el-logo;
+        };
+    }
+
+    @include desktop-up {
+        @include el-menu;
+            
+        &__logo-burger {
+            display: none;
+        } 
+        
+        &__btn {
+            padding: 12px 40px;
+        }
+    }
+
+    &__modal-burger {
+        width: 384px;
+    }
+    
+
+}
+
+//* Burger menu ===================================================
+    .menu-modal {
+    @include el-menu;
+    background-color: rgb(23, 23, 23);
+    opacity: 0.8;
+    border-radius: 30px;
+    padding: 30px 60px;
+        &__logo {
+            @include el-logo;
+            margin-bottom: 30px;
+            padding: 0;
+        }
+    
+        &__menu-list {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        &__item {
+            font-size: 30px;
+        }
+
+        &__btn {
+            @include el-btn-classic;
+            padding: 10px 20px;
+        }
+}
+//* Form ===================================================
+
+//*===================================================
+
+.modal-video {
+    &__video {
+        width: 90vw;
+        max-width: 400px;
+        height: auto;
+        aspect-ratio: 16 / 9;
+
+        @include desktop-up {
+            width: 1277px;
+            max-width: 90vw;
+            height: auto;
+        }
+    }
+};
+
+
+.is-hidden {
+    display: none;
+}

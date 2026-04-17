@@ -1,0 +1,142 @@
+@use './variables' as *;
+
+$mobile: 430px;
+$desktop: 1440px;
+
+@mixin mobile-up {
+    @media (width >=$mobile) {
+        @content;
+    }
+}
+
+@mixin mobile-only {
+    @media (width < $desktop) {
+        @content;
+    }
+}
+
+@mixin desktop-up {
+    @media (width >=$desktop) {
+        @content;
+    }
+};
+//*=================================================================
+@mixin el-center {
+    display: flex;
+    align-items: center;
+}
+//* =================================================================
+@mixin el-btn-accent {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--accent-color);
+    color: #fff;
+    border-radius: 8px;
+    transition: background-color 500ms ease-in-out;
+    &:hover, &:focus {
+            background-color: rgb(214, 36, 36);
+        }
+}
+//*=================================================================
+@mixin el-btn-classic {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 8px;
+        border: 2px solid var(--foundation--white-dark);
+        color: var(--foundation--white-dark);
+        transition: background-color 500ms ease-in-out;
+        &:hover, &:focus {
+            background-color: rgb(39, 37, 37);
+        }
+    }
+//*=================================================================
+@mixin el-reference-icon {
+    display: flex;
+    border-radius: 50%;
+    fill: rgba(255, 255, 255, 0.04);
+    background-color: var(--foundation--white-darker);
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    line-height: 1;
+    transition: background-color 500ms ease-in-out;
+        &:hover,
+        &:focus {
+            background-color: rgb(22, 22, 22);
+        }
+}
+//*=================================================================
+
+//*=================================================================
+@mixin el-logo {
+    padding-block: 30px;
+    font-weight: 700;
+    font-size: 24px;
+    color: rgb(218, 152, 31); // Wait for change
+    font-family: var(--second-family);
+}
+//*=================================================================
+@mixin el-menu {
+    &__menu-list {
+        display: inline-flex;
+        column-gap: 60px;
+ 
+        .is-active {
+            color: var(--accent-color);
+        }
+    }
+ 
+    &__menu-link {
+     transition: color 500ms ease-in-out;
+         &:hover,
+         &:focus {
+             color: var(--accent-color);
+         }
+    }
+}
+//*=================================================================
+@mixin el-main-title {
+    font-family: var(--font-family);
+    font-weight: 900;
+    color: var(--accent-color);
+    margin-bottom: 17px;
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+//*=================================================================
+
+@mixin el-background-hero-icon {
+    &__main-image-wrapper {
+        position: relative;
+    }
+    
+    &__background-hero {
+        position: absolute;
+        background: radial-gradient(circle,
+                    rgba(253, 111, 0, 0.10) 0%,
+                    rgba(42, 24, 10, 0.18) 38%,
+                    rgba(18, 18, 18, 0.72) 68%,
+                    rgba(18, 18, 18, 0) 100%);
+            bottom: 0;
+            z-index: -1;
+            left: 50%;
+            transform: translateX(-50%);
+            opacity: 0.3;
+    }
+    
+    &__background-hero-img {
+        display: flex;
+        justify-content: center;
+    }
+}
+
+//*=================================================================
+//*=================================================================
+
+//*=================================================================
+
+//*=================================================================

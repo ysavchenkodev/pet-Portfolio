@@ -1,0 +1,9 @@
+@use './mixins' as *;
+
+.container {
+    margin-inline: auto;
+    max-width: 384px;
+    @include desktop-up {
+        max-width: 1277px;
+    };
+};

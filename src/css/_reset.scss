@@ -1,0 +1,48 @@
+@use './variables' as *;
+
+html {
+    scroll-behavior: smooth;
+}
+
+*, ::after, ::before {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background: var(--foundation--grey-dark);
+    color: var(--foundation--white-dark-hover);
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    margin: 0;
+    padding: 0;
+};
+
+h1,h2,h3,h4,h5,h6,p {
+    margin: 0;
+}
+
+ul, ol {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    width: 100%;
+    display: block;
+    height: auto;
+    object-fit: cover
+};
+
+button {
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+};
+
+a {
+    text-decoration: none;
+    color: currentColor;
+};
+

@@ -1,0 +1,10 @@
+import './js/abilities.js';
+import './js/about.js';
+import './js/footer.js';
+import './js/form.js';
+import './js/header.js';
+import './js/hero.js';
+import './js/modal-form.js';
+import './js/portfolio.js';
+import './css/main.scss';
+import './js/practice.js';

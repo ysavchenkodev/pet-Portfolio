@@ -1,0 +1,78 @@
+@use './mixins' as *;
+@use './variables';
+
+.main-tech {
+    &__list {
+        @include mobile-only {
+            row-gap: 40px;
+        }
+        column-gap: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        @include desktop-up {
+            column-gap: 69px;
+        }
+
+    }
+
+    &__item {
+        width: calc((100% - 10px) / 2);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        @include desktop-up {
+            width: calc((100% - 280px) / 5);
+        }
+    };
+
+
+
+    &__wrapper-icon {
+        position: relative;
+        margin-bottom: 24px;
+    }
+    
+    &__diagram {
+        width: 90px;
+        height: 90px;
+        @include desktop-up {
+            width: 130px;
+            height: 130px;
+        }
+    }
+
+    &__icon {
+        width: 40px;
+        height: 40px;
+        @include desktop-up {
+            width: 60px;
+            height: 60px;
+        }
+         position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    &__procent-title {
+        font-weight: 700;
+        font-size: 24px;
+        color: var(--accent-color);
+        margin-bottom: 8px;
+        @include desktop-up {
+            font-size: 30px;
+        }
+    }
+
+    &__procent-desc {
+        font-weight: 700;
+        font-size: 20px;
+        @include desktop-up {
+            font-size: 24px;
+        }
+    }
+
+
+}

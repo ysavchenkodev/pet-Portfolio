@@ -1,0 +1,111 @@
+@use './variables' as *;
+@use './mixins' as *;
+@use './base' as *;
+
+.main-form {
+    &__wrapper {
+        @include desktop-up {
+            display: flex;
+            justify-content: center;
+        }
+        
+    }
+
+    &__form {
+        @include mobile-only {
+            row-gap: 16px;
+
+        }
+        display: flex;
+        max-width: 100%;
+        flex-direction: column;
+        @include desktop-up {
+            flex-direction: row;
+            max-width: 1012px;
+            column-gap: 30px;
+        }
+    }
+
+    &__wrapper-right-column {
+        display: flex;
+        flex-direction: column;
+        row-gap: 16px;
+        @include desktop-up {
+            row-gap: 30px;
+        }
+    }
+    
+    &__wrapper-left-column {
+        display: flex;
+        flex-direction: column;
+         row-gap: 16px;
+        @include desktop-up {
+            align-items: flex-end;
+            row-gap: 30px;
+        }
+    }
+
+    &__stroke {
+        outline: transparent;
+        border: transparent;
+        color: var(--foundation--white-dark-hover);
+        width: 100%;
+        padding: 14px 24px;
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.04);
+        @include desktop-up {
+            width: 491px;
+        }
+        &::placeholder {
+            line-height: 1.6;
+        }
+    }
+
+    
+    &__message {
+        border: transparent;
+        border-radius: 8px;
+        padding: 14px 24px;
+        background: rgba(255, 255, 255, 0.04);
+        resize: none;
+        width: 100%;
+        min-height: 162px;
+        color: var(--foundation--white-dark-hover);
+        &::placeholder {
+            line-height: 1.6;
+        }
+        margin-bottom: 16px;
+        @include desktop-up {
+            margin-bottom: 30px;
+            width: 491px;
+        }
+    }
+
+    &__wrapper-select {
+        color: var(--foundation--white-dark-hover);
+        padding: 14px 24px;
+        background: rgba(255, 255, 255, 0.04);
+        border: transparent;
+        width: 100%;
+        @include desktop-up {
+            width: 491px;
+        }
+    }
+
+    &__btn-submit {
+        @include mobile-only {
+            margin-inline: auto;
+        }
+        @include el-btn-classic;
+        font-size: 20px;
+        max-width: 85px;
+        padding: 8px 24px;
+        @include desktop-up {
+            max-width: 127px;
+            padding: 12px 40px;
+        }
+    }
+}
+
+
+

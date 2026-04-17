@@ -1,0 +1,100 @@
+@font-face {
+  font-family: "Kumbh Sans", serif;
+  src: url("../fonts/KumbhSans-VariableFont_YOPQ,wght.ttf") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --font-family: "Lato", sans-serif;
+  --foundation--orange-light: #fff1e6;
+  --foundation--orange-light-: hover: #ffe9d9;
+  --foundation--orange-light-: active: #fed2b0;
+  --foundation--orange-normal: #fd6f00;
+  --foundation--orange-normal-: hover: #e46400;
+  --foundation--orange-normal-: active: #ca5900;
+  --foundation--orange-dark: #be5300;
+  --foundation--orange-dark-: hover: #984300;
+  --foundation--orange-dark-: active: #723200;
+  --foundation--orange-darker: #592700;
+  --foundation--black-light: #e6e6e6;
+  --foundation--black-light-: hover: #d9d9d9;
+  --foundation--black-light-: active: #b0b0b0;
+  --foundation--black-normal: #000;
+  --foundation--black-normal-: hover: #000;
+  --foundation--black-normal-: active: #000;
+  --foundation--black-dark: #000;
+  --foundation--black-dark-: hover: #000;
+  --foundation--black-dark-: active: #000;
+  --foundation--black-darker: #000;
+  --foundation--white-light: #fefefe;
+  --foundation--white-light-: hover: #fefefe;
+  --foundation--white-light-: active: #fdfdfd;
+  --foundation--white-normal: #f8f8f8;
+  --foundation--white-normal-: hover: #dfdfdf;
+  --foundation--white-normal-: active: #c6c6c6;
+  --foundation--white-dark: #bababa;
+  --foundation--white-dark-: hover: #959595;
+  --foundation--white-dark-: active: #707070;
+  --foundation--white-darker: #575757;
+  --foundation--grey-light: #e9e9e9;
+  --foundation--grey-light-: hover: #ddd;
+  --foundation--grey-light-: active: #b9b9b9;
+  --foundation--grey-normal: #1e1e1e;
+  --foundation--grey-normal-: hover: #1b1b1b;
+  --foundation--grey-normal-: active: #181818;
+  --foundation--grey-dark: #171717;
+  --foundation--grey-dark-: hover: #121212;
+  --foundation--grey-dark-: active: #0d0d0d;
+  --foundation--grey-darker: #0b0b0b;
+}
+
+.container {
+  max-width: 384px;
+  background-color: red;
+}
+@media (width >= 1440px) {
+  .container {
+    max-width: 1277px;
+  }
+}
+
+*, ::after, ::before {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--foundation--grey-dark-);
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin: 0;
+}
+
+ul, ol {
+  list-style-type: none;
+  margin: 0;
+}
+
+img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  text-decoration: none;
+  color: currentColor;
+}
+
+body {
+  background-color: rgb(123, 255, 0);
+  color: blue;
+}
+
+/*# sourceMappingURL=main.css.map */

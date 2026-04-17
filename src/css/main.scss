@@ -1,0 +1,23 @@
+@use './reset';
+@use './fonts';
+@use './container';
+@use './variables' as *;
+@use './mixins' as *;
+
+//* Sections
+@use './header';
+@use './hero.scss';
+@use './about';
+@use './abilities';
+@use './portfolio';
+@use './form';
+@use './footer';
+@use './modal-form';
+@use './tech.scss';
+
+
+@include desktop-up {
+    .is-hidden {
+        display: none;
+    }
+}

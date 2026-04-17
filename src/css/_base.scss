@@ -1,0 +1,34 @@
+
+$mobile: 430px;
+$desktop: 1440px;
+
+@media (width >= $mobile) {
+
+    .section {
+        padding-block: 100px;
+    }
+
+    .title {
+        font-weight: 700;
+        color: var(--foundation--white-light);
+        text-align: center;
+        font-size: 24px;
+    }
+
+    
+    
+}
+
+   @media (width >= $desktop) {
+
+    .section {
+        padding-block: 150px;
+    }
+
+      .title {
+        font-weight: 700;
+        color: var(--foundation--white-light);
+        text-align: center;
+        font-size: 40px;
+      }
+   }
